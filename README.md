@@ -1,4 +1,10 @@
-# CrediKhaata 📒
+# CrediKhaata — Credit Ledger
+
+React portfolio project demonstrating client-side state, forms and ledger workflows. Authentication is simulated.
+
+[Developer portfolio](https://github.com/mustaq888) · [Source repository](https://github.com/mustaq888/creditkhata)
+
+## Project documentation
 
 A simple credit ledger app for small shopkeepers to manage credit sales, track repayments, and monitor overdue payments.
 
