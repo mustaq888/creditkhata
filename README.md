@@ -103,3 +103,9 @@ All data is stored in **localStorage** under these keys:
 - **Overdue** = `currentDate > dueDate` AND `remainingBalance > 0`
 - **Repayment** reduces the `remainingBalance` of the selected loan (cannot go below 0)
 - **Next Due Date** = earliest due date among unpaid loans
+
+## Deployed demonstration
+
+[Vercel demo](https://creditkhata-psi.vercel.app)
+
+Vercel production build status: READY (checked December 14, 2026). Deployment readiness is not a full functional or database verification.
